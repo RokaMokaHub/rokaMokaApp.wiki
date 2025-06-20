@@ -1,2 +1,2 @@
 # User Provider
-> Foi adicionado um user provider para fazer o gerenciamento de tipos de usuarios no aplicativo, temos 4 tipos: Administrador, Curador, Pesquisador e Comum.
+> Foi adicionado um user provider para fazer o gerenciamento de tipos de usuarios no aplicativo, temos 4 tipos: Administrador, Curador, Pesquisador e Comum. É usado depois do login para que seja setado o tipo de usuario para navegar na aplicação.
