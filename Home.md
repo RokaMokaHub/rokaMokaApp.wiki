@@ -3,7 +3,9 @@ Aqui fica a wiki do app Roká Moká, caso modificar alguma destas estruturas, ad
 Importante:
 
 > Sempre seguir o padrao de nomes de arquivos e classes
+
 > Seguir a estrutura já criada
+
 > Seguir fielmente o modelo criado no figma
 
 
